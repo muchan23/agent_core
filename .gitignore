@@ -1,0 +1,12 @@
+vscode/
+.env
+pm-navigator/node_modules/
+pm-navigator/out/
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+dist/
+.DS_Store
+/tmp/
+*.log

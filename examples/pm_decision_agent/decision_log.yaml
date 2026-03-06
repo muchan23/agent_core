@@ -1,0 +1,18 @@
+decisions:
+- chosen: stripeみたいなアプリ
+  decision: プロダクトのアイデアとしてstripeみたいなアプリを選ぶべきか
+  philosophy_cited:
+  - core_values[0]
+  - core_values[1]
+  - decision_principles[0]
+  timestamp: '2026-03-04T23:30:33.587383'
+- chosen: 選択肢を特定する
+  decision: 選択肢が明確ではないため助言できない
+  philosophy_cited: []
+  timestamp: '2026-03-04T23:35:47.950336'
+- chosen: ストライプの模倣品ではなく差別化ポイントを定義する
+  decision: 何を作るか不明確からStripe模倣品検討について
+  philosophy_cited:
+  - decision_principles[1]
+  - anti_patterns[1]
+  timestamp: '2026-03-04T23:40:31.853343'

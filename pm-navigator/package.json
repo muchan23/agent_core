@@ -1,0 +1,87 @@
+{
+  "name": "pm-navigator",
+  "displayName": "PM Navigator",
+  "description": "Mindmap-style thinking navigator for Product Managers",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "pm-navigator",
+          "title": "PM Navigator",
+          "icon": "$(symbol-structure)"
+        }
+      ]
+    },
+    "views": {
+      "pm-navigator": [
+        {
+          "id": "pmThinkingMap",
+          "name": "Thinking Map"
+        },
+        {
+          "id": "pmChat",
+          "name": "AI Chat",
+          "type": "webview"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "PM Navigator",
+      "properties": {
+        "pmNavigator.openaiApiKey": {
+          "type": "string",
+          "default": "",
+          "description": "OpenAI API Key"
+        }
+      }
+    },
+    "commands": [
+      {
+        "command": "pm-navigator.refresh",
+        "title": "Refresh",
+        "icon": "$(refresh)"
+      },
+      {
+        "command": "pm-navigator.addNode",
+        "title": "Add Node",
+        "icon": "$(add)"
+      }
+    ],
+    "menus": {
+      "view/title": [
+        {
+          "command": "pm-navigator.refresh",
+          "when": "view == pmThinkingMap",
+          "group": "navigation"
+        },
+        {
+          "command": "pm-navigator.addNode",
+          "when": "view == pmThinkingMap",
+          "group": "navigation"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.3.0"
+  },
+  "dependencies": {
+    "openai": "^6.27.0"
+  }
+}
